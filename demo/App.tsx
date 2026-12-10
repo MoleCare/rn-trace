@@ -274,7 +274,7 @@ export function App() {
       <TracePanel />
 
       <footer>
-        <a href="https://github.com/MoleCare/rn-trace">GitHub</a> ·{' '}
+        <a href="https://github.com/YauhenBichel/rn-trace">GitHub</a> ·{' '}
         <a href="https://www.npmjs.com/package/@molecare/rn-trace">npm</a> ·
         Made by <a href="https://www.molecare.co.uk">MoleCare</a>. The demo runs
         in your browser and sends nothing anywhere.

@@ -1,12 +1,12 @@
 # @molecare/rn-trace
 
 [![npm](https://img.shields.io/npm/v/@molecare/rn-trace)](https://www.npmjs.com/package/@molecare/rn-trace)
-[![CI](https://github.com/MoleCare/rn-trace/actions/workflows/ci.yml/badge.svg)](https://github.com/MoleCare/rn-trace/actions/workflows/ci.yml)
+[![CI](https://github.com/YauhenBichel/rn-trace/actions/workflows/ci.yml/badge.svg)](https://github.com/YauhenBichel/rn-trace/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
 Find out why a tap "did nothing".
 
-**[Try the live demo](https://molecare.github.io/rn-trace/)**: tap a slow button in your browser and watch the trace, including the spans it sends to OpenTelemetry.
+**[Try the live demo](https://yauhenbichel.github.io/rn-trace/)**: tap a slow button in your browser and watch the trace, including the spans it sends to OpenTelemetry.
 
 Often the button worked. The JS thread was busy, so nothing appeared for a few seconds, and the person tapped again. Sometimes the second tap even undid the first. This package records the few facts that tell those cases apart:
 
@@ -239,7 +239,7 @@ Do not put personal data in `data`. Anything you pass ends up in a device log.
 
 ## Demo
 
-The [live demo](https://molecare.github.io/rn-trace/) is in [`demo/`](demo). It imports the package from `src/`, so it always shows the code on `main`. Run it locally with `npm run demo`.
+The [live demo](https://yauhenbichel.github.io/rn-trace/) is in [`demo/`](demo). It imports the package from `src/`, so it always shows the code on `main`. Run it locally with `npm run demo`.
 
 ## License
 
