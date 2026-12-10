@@ -4,6 +4,15 @@ All notable changes to this package are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Changed
+
+- The repository moved to `YauhenBichel/rn-trace`. The links in
+  `package.json`, the README, SECURITY.md and the demo point there, and the
+  live demo is now at https://yauhenbichel.github.io/rn-trace/. The package
+  name `@molecare/rn-trace` is unchanged.
+
 ## 0.2.0 (2026-10-20)
 
 ### Added
